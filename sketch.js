@@ -27,7 +27,7 @@ function preload() {
   puddingHeart = loadImage("assets/puddingHeart.png");
   // Source: 	LuizMelo (2023), Pet Cats Pack [Source Image]. https://luizmelo.itch.io/pet-cat-pack
   cat = loadImage("assets/cat.png");
-  catRun = loadImage("assets/Cat-run.png");
+  catRun = loadImage("assets/Cat-Run.png");
   //Source: Own film photo
   gameOverImg = loadImage("assets/gameOver.jpg");
   soundFormats("mp3", "wav");
