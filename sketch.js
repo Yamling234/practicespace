@@ -27,14 +27,14 @@ function preload() {
   puddingHeart = loadImage("assets/puddingHeart.png");
   // Source: 	LuizMelo (2023), Pet Cats Pack [Source Image]. https://luizmelo.itch.io/pet-cat-pack
   cat = loadImage("assets/cat.png");
-  catRun = loadImage("assets/cat-run.png");
+  catRun = loadImage("assets/Cat-run.png");
   //Source: Own film photo
   gameOverImg = loadImage("assets/gameOver.jpg");
   soundFormats("mp3", "wav");
   //Source: riheko3606 (2016), Pom Pom Purin: Korokoro Daibouken [Source Audio]. https://downloads.khinsider.com/game-soundtracks/album/pom-pom-purin-korokoro-daibouken-3ds-gamerip-2016
   levelCompletedSound = loadSound("assets/levelCompleted.mp3");
   levelCompletedSound.setVolume(0.5);
-  gameOverSong = loadSound("assets/gameOverSong.mp3");
+  gameOverSong = loadSound("assets/GameOverSong.mp3");
   gameOverSong.setVolume(0.5);
   backgroundMusic = loadSound("assets/backgroundMusic.mp3");
   backgroundMusic.setVolume(0.3);
